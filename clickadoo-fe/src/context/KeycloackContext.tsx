@@ -33,8 +33,9 @@ const KeycloakProvider: React.FC<KeycloakProviderProps> = ({ children }) => {
       const keycloackConfig = {
         url: import.meta.env.VITE_KEYCLOAK_URL as string,
         realm: import.meta.env.VITE_KEYCLOAK_REALM as string,
-        clientId: import.meta.env.VITE_KEYCLOAK_CLIENT as string,
+        clientId: import.meta.env.VITE_KEYCLOAK_CLIENT_ID as string,
       }
+      console.log('keycloackConfig', keycloackConfig)
       const keycloakInstance: Keycloak = new Keycloak(keycloackConfig)
 
       keycloakInstance
